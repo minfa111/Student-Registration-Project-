@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h2>Student Registration</h2>
+
+        <form id="studentForm">
+
+            <input type="text" id="name"
+                   placeholder="Full Name" required>
+
+            <input type="text" id="regno"
+                   placeholder="Roll Number" required>
+
+            <input type="email" id="email"
+                   placeholder="Email" required>
+
+            <input type="tel" id="mobile"
+                   placeholder="Mobile Number" required>
+
+            <input type="number" id="cgpa"
+                   placeholder="CGPA" min="0" max="10"
+                   step="0.01" required>
+
+            <input type="password" id="password"
+                   placeholder="Set a Password" required>
+
+            <select id="domain" required>
+                <option value="">Select Your Domain</option>
+                <option>Artificial Intelligence</option>
+                <option>Cyber Security</option>
+                <option>Web Development</option>
+                <option>Data Science</option>
+            </select>
+
+            <input type="file" id="file">
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
